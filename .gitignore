@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.Python
+build/
+dist/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# C++ engine build output (see cpp_engine/README.md to build locally)
+cpp_engine/build/
+
+# Generated pipeline output -- regenerate with:
+#   PYTHONPATH=. python3 real_market_validation/run_all.py
+#   PYTHONPATH=. python3 real_market_validation/build_report.py
+# real_data_validation.ipynb is the committed, pre-executed artifact that
+# covers the same ground and doesn't need to be regenerated to be viewed.
+outputs/

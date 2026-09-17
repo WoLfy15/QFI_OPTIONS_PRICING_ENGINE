@@ -1,0 +1,19 @@
+numpy>=1.26
+scipy>=1.11
+yfinance>=0.2
+pytest>=8.0
+
+# real_market_validation/
+pandas>=2.0
+matplotlib>=3.8
+
+# pricing_engine/calibration/heston_calibration.py uses scipy.optimize (already above)
+
+# cpp_engine/ -- optional, only needed to build the C++ extension; the rest
+# of the project (including all Python tests) runs without it. See
+# cpp_engine/README.md for build instructions.
+# pybind11>=2.12
+
+# only needed to regenerate real_data_validation.ipynb via build_notebook.py;
+# not required to run the engine, the tests, or open the notebook itself
+# nbformat>=5.9
